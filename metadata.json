@@ -1,0 +1,6 @@
+{
+  "name": "GLOW_LAB",
+  "description": "AI-powered skincare analysis, personalized routine generation, and clinical product recommendations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

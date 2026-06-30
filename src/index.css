@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", sans-serif;
+  
+  --color-brand-primary: #43634f;
+  --color-brand-primary-light: #c8ebd2;
+  --color-brand-secondary: #476272;
+  --color-brand-secondary-light: #cae7fa;
+  --color-brand-bg: #f4fafd;
+  --color-brand-card: #ffffff;
+}
+
+/* Custom styles for smooth animations and ambient glows */
+.scan-glow {
+  animation: pulse-glow 3s infinite ease-in-out;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(67, 99, 79, 0.2); }
+  50% { box-shadow: 0 0 40px rgba(67, 99, 79, 0.4); }
+}
+
+.ai-hotspot {
+  animation: hotspot-pulse 2s infinite ease-in-out;
+}
+
+@keyframes hotspot-pulse {
+  0% { transform: scale(1); opacity: 0.8; box-shadow: 0 0 0 0 rgba(172, 207, 183, 0.7); }
+  70% { transform: scale(1.1); opacity: 1; box-shadow: 0 0 0 10px rgba(172, 207, 183, 0); }
+  100% { transform: scale(1); opacity: 0.8; box-shadow: 0 0 0 0 rgba(172, 207, 183, 0); }
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
